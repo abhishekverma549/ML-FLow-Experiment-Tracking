@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MLflow local tracking logs and artifacts
+mlruns/
+mlartifacts/
+
+# MLflow SQLite database and temporary transaction files
+mlflow.db
+*.db-shm
+*.db-wal
